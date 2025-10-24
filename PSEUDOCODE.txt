@@ -1,0 +1,24 @@
+START
+  PROMPT user: "Enter integer 1"
+  READ int a
+  PROMPT user: "Enter integer 2"
+  READ int b
+  PROMPT user: "Enter integer 3"
+  READ int c
+
+  ALLOCATE int* pA = new int
+  ALLOCATE int* pB = new int
+  ALLOCATE int* pC = new int
+  
+  STORE *pA = a
+  STORE *pB = b
+  STORE *pC = c
+  
+  PRINT values: a, b, c
+  PRINT pointer addresses: pA, pB, pC
+  PRINT values via pointers: *pA, *pB, *pC
+  
+  DEALLOCATE memory: delete pA, delete pB, delete pC
+
+END
+
